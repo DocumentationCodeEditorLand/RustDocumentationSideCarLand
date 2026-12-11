@@ -1,2 +1,2 @@
-window.ALL_CRATES = ["Download","SideCar"];
-//{"start":21,"fragment_lengths":[10,10]}
+window.ALL_CRATES = [{"c":"Download"},{"c":"SideCar"}];
+//{"start":21,"fragment_lengths":[16,16]}
