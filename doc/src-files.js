@@ -1,2 +1,2 @@
-createSrcSidebar('[["Download",["",[],["Download.rs"]]],["SideCar",["",[],["Download.rs","Library.rs"]]]]');
-//{"start":19,"fragment_lengths":[36,49]}
+createSrcSidebar('[["Download",["",[],["Download.rs","Template.rs"]]],["SideCar",["",[],["Assembly.rs","Download.rs","Library.rs","Template.rs"]]],["SideCarServe",["",[],["Serve.rs","Template.rs"]]]]');
+//{"start":19,"fragment_lengths":[50,77,52]}
